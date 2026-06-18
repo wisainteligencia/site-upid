@@ -1,4 +1,4 @@
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight, MapPin, Instagram, Facebook } from "lucide-react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import logo from "@/assets/logo-upid.png";
 
@@ -37,6 +37,26 @@ const FooterCTA = () => {
           <p className="text-muted-foreground text-sm flex items-center gap-2">
             <MapPin className="w-4 h-4" /> São João del Rei/MG — Atendimento Nacional
           </p>
+          <div className="flex items-center gap-4">
+            <a
+              href="https://www.instagram.com/hubwisa"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors"
+              aria-label="Instagram"
+            >
+              <Instagram className="w-5 h-5" />
+            </a>
+            <a
+              href="https://www.facebook.com/hubwisa"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors"
+              aria-label="Facebook"
+            >
+              <Facebook className="w-5 h-5" />
+            </a>
+          </div>
           <p className="text-muted-foreground/50 text-xs">
             © {new Date().getFullYear()} UP iD – Inteligência Digital. Todos os direitos reservados.
           </p>

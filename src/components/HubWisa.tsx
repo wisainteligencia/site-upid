@@ -21,7 +21,7 @@ const HubWisa = () => {
               </div>
             </div>
             <h3 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
-              Conheça o Hub WiSa
+              Sobre a WiSa Inteligência para Negócios
             </h3>
             <p className="text-base mb-8 max-w-2xl mx-auto text-muted-foreground">
               Somos um ecossistema de inteligência B2B focado em crescimento escalável. 
@@ -29,7 +29,7 @@ const HubWisa = () => {
             </p>
             <Button size="lg" asChild className="gradient-green text-primary-foreground text-base px-8 py-6 rounded-lg font-semibold">
               <a href="https://hubwisa.com.br" target="_blank" rel="noopener noreferrer">
-                Acessar Hub WiSa
+                Acessar Nosso Site
                 <ExternalLink className="w-4 h-4 ml-2" />
               </a>
             </Button>
